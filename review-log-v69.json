@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-30",
+  "reviewed_ids": [
+    8120,
+    8130,
+    9349,
+    7970,
+    7912,
+    7978,
+    9076,
+    9350,
+    7938,
+    8175,
+    7971,
+    7865,
+    7922,
+    7899,
+    7908,
+    7910
+  ],
+  "merged_supplement_count": 13,
+  "additional_review_count": 3,
+  "changed_groups": [
+    7899,
+    7908,
+    9076
+  ],
+  "counts": {
+    "gap": 6,
+    "doing": 108,
+    "unknown": 101,
+    "done": 5,
+    "prior": 4
+  },
+  "scope": "合併V6.8 13筆，另補查3筆；非16筆均全文重查。保留V6.7複核記錄；未全面核驗227筆。",
+  "history": [
+    {
+      "id": 8120,
+      "title": "三層級兒少醫療網",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有實際服務成果"
+    },
+    {
+      "id": 8130,
+      "title": "出院準備銜接長照",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有實際服務成果"
+    },
+    {
+      "id": 9349,
+      "title": "護理師國考多元化",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有考試制度推動"
+    },
+    {
+      "id": 7970,
+      "title": "國家語言研究發展中心",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有立法提案"
+    },
+    {
+      "id": 7912,
+      "title": "青年政策白皮書",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有初稿及研議"
+    },
+    {
+      "id": 7978,
+      "title": "博物館智慧升級",
+      "before": "unknown",
+      "after": "unknown",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "既有計畫有成果及缺失；任內原計畫增量待核"
+    },
+    {
+      "id": 9076,
+      "title": "上市櫃最低薪審查",
+      "before": "unknown",
+      "after": "doing",
+      "reason": "V6.9：由待核實改列已有措施；只確認可核對措施，非完整兌現。",
+      "stage": "已有新審查規範"
+    },
+    {
+      "id": 9350,
+      "title": "擴大護理系所招生",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "有增額報導，待官方數據"
+    },
+    {
+      "id": 7938,
+      "title": "夜間照顧與24小時失能支持",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有相關服務，原目標待核"
+    },
+    {
+      "id": 8175,
+      "title": "特殊境遇兒少與替代性照顧",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有制度及修法研議，延長待核"
+    },
+    {
+      "id": 7971,
+      "title": "健全國家語言",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "已有法制及延續措施"
+    },
+    {
+      "id": 7865,
+      "title": "優先改善600處路口",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "有改善紀錄，原清單及期限待核"
+    },
+    {
+      "id": 7922,
+      "title": "18歲公民權",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "有立法方向，憲政成果待核"
+    },
+    {
+      "id": 7899,
+      "title": "新住民子女友善學習環境",
+      "before": "unknown",
+      "after": "doing",
+      "reason": "V6.9：由待核實改列已有措施；只確認可核對措施，非完整兌現。",
+      "stage": "已有教育支持措施及任內系統整併"
+    },
+    {
+      "id": 7908,
+      "title": "擴大特殊教育經費",
+      "before": "unknown",
+      "after": "doing",
+      "reason": "V6.9：由待核實改列已有措施；只確認可核對措施，非完整兌現。",
+      "stage": "已有經費及教學支持措施；增幅待核"
+    },
+    {
+      "id": 7910,
+      "title": "精進特教鑑定安置及支持網絡",
+      "before": "doing",
+      "after": "doing",
+      "reason": "V6.9：補充證據，維持原分類。",
+      "stage": "既有措施持續推進；前任發布、本任施行"
+    }
+  ]
+}
